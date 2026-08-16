@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#ff7cab" />
+  <title>Happy 20th Birthday, Adsaya 💗</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <nav class="nav">
+    <a class="brand" href="#home">Thangachima💗<span>20</span></a>
+    <div class="nav-links">
+      <a href="#memories">Memories</a>
+      <a href="#reasons">20 Reasons</a>
+      <a href="#letter">Letter</a>
+      <button id="musicBtn" class="music-btn" type="button" aria-label="Toggle music">♫ Music</button>
+    </div>
+  </nav>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="floating-shape shape-1">✦</div>
+      <div class="floating-shape shape-2">♥</div>
+      <div class="floating-shape shape-3">20</div>
+
+      <div class="hero-copy reveal">
+        <p class="eyebrow">A LITTLE WEBSITE FOR MY FAVORITE PERSON</p>
+        <h1>Happy <span>20th</span><br/>Birthday, Adsaya!</h1>
+        <p class="hero-text">
+          Twenty years of your smile, your chaos, your kindness, and all the little things that make you completely unforgettable.
+        </p>
+        <div class="hero-actions">
+          <button class="primary-btn" id="surpriseBtn" type="button">Open your surprise ✨</button>
+          <a class="secondary-btn" href="#memories">Walk down memory lane ↓</a>
+        </div>
+      </div>
+
+      <div class="hero-card reveal delay-1">
+        <div class="polaroid main-photo">
+          <div class="photo-placeholder">
+             <img src="my-sis.jpeg" alt="My sister" style="width:100%;height:100%;object-fit:cover;display:block;">
+          </div>
+          <p>To the girl who makes life brighter ♡</p>
+        </div>
+        <div class="mini-badge">EST. 2006</div>
+      </div>
+    </section>
+
+    <section class="stats-strip">
+      <div><strong>20</strong><span>Years of magic</span></div>
+      <div><strong>6</strong><span>Months of memories</span></div>
+      <div><strong>∞</strong><span>Reasons to love you</span></div>
+      <div><strong>1</strong><span>Irreplaceable sister</span></div>
+    </section>
+
+    <section id="memories" class="section memories-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">OUR STORY</p>
+        <h2>Some memories deserve<br/>their own little museum.</h2>
+      </div>
+
+      <div class="memory-grid">
+        <article class="memory-card tall reveal">
+          <img src="cute-smile.jpeg" alt="My sister" style="width:100%;height:100%;object-fit:cover;display:block;">
+          <div class="memory-copy">
+            <span class="year">Cute smile</span>
+            <h3>Always smiling like a baby girl.</h3>
+            <p>Every time I see your smile, it fills my heart with joy.</p>
+          </div>
+        </article>
+        <article class="memory-card reveal delay-1">
+          <img src="art.jpeg" alt="My sister" style="width:100%;height:100%;object-fit:cover;display:block;">
+          <div class="memory-copy">
+            <span class="year">Artist</span>
+            <h3>My little artist.</h3>
+            <p>Some arts are more valuable because of the love and care that goes into creating them.</p>
+          </div>
+        </article>
+        <article class="memory-card reveal delay-2">
+          <img src="both-us.jpeg" alt="My sister" style="width:100%;height:100%;object-fit:cover;display:block;">
+          <div class="memory-copy">
+            <span class="year">Both of Us</span>
+            <h3>Look at us!</h3>
+            <p>Always remember the good times we share together.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="reasons" class="section reasons-section">
+      <div class="section-heading centered reveal">
+        <p class="eyebrow">BECAUSE 20 DESERVES 20</p>
+        <h2>20 reasons you’re the best sister</h2>
+        <p>Tap any card. The order is random because choosing a favorite reason is impossible.</p>
+      </div>
+      <div id="reasonGrid" class="reason-grid"></div>
+    </section>
+
+    <section class="timeline-section section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">CHAPTER 20</p>
+        <h2>A new decade begins.</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal"><span>01</span><div><h3>Dream bigger</h3><p>May this year take you somewhere your younger self would be proud to see.</p></div></div>
+        <div class="timeline-item reveal"><span>02</span><div><h3>Choose yourself</h3><p>Protect your peace, trust your instincts, and never shrink to fit somewhere.</p></div></div>
+        <div class="timeline-item reveal"><span>03</span><div><h3>Collect moments</h3><p>Take the trip, laugh loudly, photograph everything, and keep the people who feel like home.</p></div></div>
+        <div class="timeline-item reveal"><span>04</span><div><h3>Remember this</h3><p>No matter where life takes you, you will always have someone cheering for you.</p></div></div>
+      </div>
+    </section>
+
+    <section class="coupon-section section">
+      <div class="section-heading centered reveal">
+        <p class="eyebrow">SISTER PRIVILEGES</p>
+        <h2>Your birthday coupons</h2>
+      </div>
+      <div class="coupon-grid">
+        <div class="coupon reveal"><span>01</span><h3>One free treat</h3><p>Your choice. No questions asked.</p><small>VALID FOREVER*</small></div>
+        <div class="coupon reveal delay-1"><span>02</span><h3>Emergency call</h3><p>For drama, advice, or absolutely nothing.</p><small>24/7 ACCESS</small></div>
+        <div class="coupon reveal delay-2"><span>03</span><h3>One argument win</h3><p>Redeem carefully. Extremely powerful.</p><small>LIMITED EDITION</small></div>
+      </div>
+    </section>
+
+    <section id="letter" class="letter-section section">
+      <div class="letter-wrap reveal">
+        <p class="eyebrow">ONE THING I REALLY WANT TO SAY</p>
+        <h2>A letter for you.</h2>
+        <div class="letter-paper">
+          <p>Dear Adsaya,</p>
+          <p>
+           Once Again Happy Birthday Achchuma🥳, 6 maatham aachu naanka rendu peerum meet panni. Epdi poochune therila intha 6 maatham🙃. Aana eanda ivlo fast poochunu feel panran🙁. Enaku kidacha rompa periya gift nee😚. Enaku ithu varai ipdi paasam kaadi care panna oru thangachi illla unna thavira. Unna mari oru person ah naan paathathe illa iniyum paapananu therila. Itha type pannumpothe kan kalankithu light ah🥲🥺. Nee enaku thangachi maddum illa ennoda ponnu maari di en ponnu achchuma.
+          </p>
+          <p>
+             Unaku enkuuda irukumpothu evlo santhosam irunthicho therla but enaku iruntha santhosam rompa rompa perusu😊😊😊. Enna aanalum naama ipdiye irukanumnu aasai paduran. Ethu nadanthalum nee enka poonalum intha anna va maaranthidatha avlo than sollidan🧐. Unaku eppo ena help veenumnalum anna irukan athayum maranthidatha. Unake theriyum annaku evlothuku unna pidikum endum🫠. Enaku ipo oru maari manasu kasdama iruku ini unna yaaru paathupa🫤. Unakku eethumna yaaru care pannipa🤔.
+          </p>
+          <p>
+             Naan unkuuda iruntha ovoru nodiyum naan unna santhosama than paathukiden nu nampuran. Inime unnoda life la epavum nee happy ah irukanum😋. Intha birthday la irunthu unoda life rompa happy ah irukum. Nee aasai padda ellam kidaikum. Ennoda thangapulla nee. Etha pathiyum joosichu kulampaatha. Ethunaalum anna irukan maranthidatha😘😘😘😘😘😘🫂🫂🫂🫂🫂. 
+          </p>
+          <p>
+            Love You So Much Thangapulla🫂, Kuddyma🫂, Thangam🫂, Padduma🫂, Baby girl🫂, En Ponnu🫂.
+            🥰🥰😘😘😚😚😚😍😍😍😍😍😘😘😘😘
+          </p>
+          <p class="signature">With all my love,<br/><strong>Your Disha Anna ♡</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="finale section">
+      <div class="finale-card reveal">
+        <p>MAKE A WISH</p>
+        <div class="cake" id="cake" role="button" tabindex="0" aria-label="Blow out the birthday candle">
+          <div class="flame"></div>
+          <div class="candle"></div>
+          <div class="cake-top"></div>
+          <div class="cake-body"><span>20</span></div>
+        </div>
+        <h2>Blow out the candle!</h2>
+        <p class="hint">Tap the cake when you’ve made your wish.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with an unreasonable amount of sibling love ♡</p>
+    <p>Happy 20th Birthday!</p>
+  </footer>
+
+  <div class="modal" id="surpriseModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" type="button" data-close-modal>×</button>
+      <div class="gift-icon">🎁</div>
+      <p class="eyebrow">SURPRISE!</p>
+      <h2 id="modalTitle">You are officially 20!</h2>
+      <p>May your birthday be the start of your happiest chapter yet. You deserve every beautiful thing coming your way.</p>
+      <button class="primary-btn" id="confettiBtn" type="button">More confetti please 🎉</button>
+    </div>
+  </div>
+
+  <!-- Optional: add your own mp3 as birthday-song.mp3 in this folder -->
+  <audio id="birthdayAudio" loop preload="none">
+    <source src="birthday-song.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
